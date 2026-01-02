@@ -82,5 +82,94 @@
             <button>contact me</button>
         </div>
     </div>
+    <?php
+        // doing echos
+        echo"hello swikrity! <br>"; 
+        echo"hello";
+        echo"<h1> Hello Swikrity </h1>";
+
+        // initalizing a variable 
+        $name="swik";
+        echo $name;
+        echo"<br>";
+
+        $age=10;
+        echo $age;
+        echo"<br>";
+
+        $floating=1.30;
+        echo $floating;
+        echo"<br>";
+
+        $salary=100000;
+        echo $salary;
+        echo "<br>";
+
+        $boolean=true;
+        echo $boolean;
+        echo "<br>";
+
+        $array=[0,1,2,3,4];
+        echo $array[2];
+        echo "<br>";
+
+         $array=["hi",22.10,true,3];
+         print_r($array);
+         echo "<br>";
+         echo $age.$salary;
+         echo "<br>";
+         echo"this is my name $name &nbsp &nbsp &nbsp "."this is my age  $age";
+         echo "<br>";
+
+         $a=9;
+         $b=2;
+         $sum=$a +$b;
+         echo $sum;
+         echo "<br>";
+
+         $c=3;
+         $d=2;
+         $sub=$c-$d;
+         echo $sub;
+        echo "<br>";
+
+         $e=2;
+         $f=4;
+         $mul=$e*$f;
+         echo"$mul";
+          echo "<br>";
+
+         if($a==1){
+            echo"this is 1 <br>";
+         }
+         else{
+            echo"the number is $a";
+            echo "<br>";
+         }
+        // if -elseif-else 
+         if($age>=10){
+            echo"you are still a child";
+            echo "<br>";
+         }
+         elseif($age>=30){
+            echo"oh you are still young";
+            echo "<br>";
+         }
+         else{
+            echo"you are old man!";
+            echo "<br>";
+         }
+
+        //  if name is captain give access 
+        if($name=="swikrity"){
+            echo"you have a access";
+            echo "<br>";
+         }
+         else{
+            echo"OH YOU ARE SPY. You dont have any access";
+            echo "<br>";
+         }
+
+    ?>
 </body>
 </html>
